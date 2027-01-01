@@ -1,2 +1,2 @@
-# first-repo
+# First repository
 my first repo
