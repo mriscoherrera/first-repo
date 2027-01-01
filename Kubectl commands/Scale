@@ -1,0 +1,1 @@
+kubectl scale deployment pihole -n pihole --replicas=1
