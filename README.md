@@ -1,2 +1,4 @@
 # First repository
-my first repo
+This is my first repository
+
+Este es mi primer repositorio
